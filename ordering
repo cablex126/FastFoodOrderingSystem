@@ -1,0 +1,1064 @@
+using System;
+using System.Reflection;
+using System.Runtime.ConstrainedExecution;
+
+public interface orderingSystem
+{
+    string ProductName { get; }
+    double Price { get; }
+    void ProcessOrder();
+    void AddOptional(string item, double price);
+}
+
+public class SsgEggMfn : orderingSystem
+{
+    public string ProductName => "Sausage Egg Muffin";
+    public double Price => 2.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class CsyEggDsl : orderingSystem
+{
+    public string ProductName => "Chessy Egg Desal";
+    public double Price => 3.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Ccs : orderingSystem
+{
+    public string ProductName => "Crispy Chicken Sandwich";
+    public double Price => 4.0; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Bm : orderingSystem
+{
+    public string ProductName => "Burger Mcdo";
+    public double Price => 4.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Hc : orderingSystem
+{
+    public string ProductName => "2pc Hotcake";
+    public double Price => 5.0; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class BigMac : orderingSystem
+{
+    public string ProductName => "Big Mac";
+    public double Price => 5.1; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Qpc : orderingSystem
+{
+    public string ProductName => "Quarter Pounder with Cheese";
+    public double Price => 5.2; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class McCkn : orderingSystem
+{
+    public string ProductName => "Mc Chicken";
+    public double Price => 5.3; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Chb : orderingSystem
+{
+    public string ProductName => "Cheese Burger";
+    public double Price => 5.4; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class CknFillet : orderingSystem
+{
+    public string ProductName => "Chicken Fillet";
+    public double Price => 5.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Alaking : orderingSystem
+{
+    public string ProductName => "Ala King";
+    public double Price => 5.6; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Mps1 : orderingSystem
+{
+    public string ProductName => "1pc Mushroom Pepper Steak";
+    public double Price => 5.7; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Mps2 : orderingSystem
+{
+    public string ProductName => "2pc Mushroom Pepper Steak";
+    public double Price => 5.8; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class Spag : orderingSystem
+{
+    public string ProductName => "Spaghetti";
+    public double Price => 6.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class CknSpag : orderingSystem
+{
+    public string ProductName => "Chicken Spaghetti";
+    public double Price => 7.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+public class CSpySpag : orderingSystem
+{
+    public string ProductName => "Chicken Spicy Spaghetti";
+    public double Price => 8.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class C1pc : orderingSystem
+{
+    public string ProductName => "1pc Chicken";
+    public double Price => 8.0; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class C2pc : orderingSystem
+{
+    public string ProductName => "2pc Chicken";
+    public double Price => 8.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class CSpy1pc : orderingSystem
+{
+    public string ProductName => "1pc Chicken Spicy";
+    public double Price => 9.0; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+public class CSpy2pc : orderingSystem
+{
+    public string ProductName => "2pc Chicken Spicy";
+    public double Price => 8.5; // Base price of the product
+
+    // Optional items
+    private bool _hasFries;
+    private bool _hasDrink;
+
+    // Method implementation to process the order
+    public void ProcessOrder()
+    {
+        double totalPrice = Price;
+        Console.WriteLine($"Your order is {ProductName}.");
+
+        if (_hasFries)
+        {
+            totalPrice += 1.0; // Price for fries
+            Console.WriteLine("Added Fries to your order.");
+        }
+
+        if (_hasDrink)
+        {
+            totalPrice += 0.5; // Price for drink
+            Console.WriteLine("Added Drink to your order.");
+        }
+
+        Console.WriteLine($"Total amount: {totalPrice}");
+    }
+
+    // Method to add optional items
+    public void AddOptional(string item, double price)
+    {
+        switch (item.ToLower())
+        {
+            case "fries":
+                _hasFries = true;
+                break;
+            case "drink":
+                _hasDrink = true;
+                break;
+            default:
+                Console.WriteLine("Item not recognized.");
+                break;
+        }
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        orderingSystem order = null;
+        Console.WriteLine("-----------------Welcome to my Mac Ordering System--------------");
+        Console.WriteLine("\n\n1. Sausage Egg Muffin\t\t\t\t2. Burger Mcdo\n3. Big Mac\t\t\t\t\t4. Mc Chicken\n5. Chicken Fillet\t\t\t\t6. 1pc Mushroom Pepper Steak\n7. Spaghetti\t\t\t\t\t8.Chicken Spicy Spaghetti\n9. 2pc Chicken\t\t\t\t\t10. 2pc Chicken Spicy\n11. Crispy Chicken Sandwich\t\t\t12. 2pc Hotcake\n13. Quarter Pounder with Cheese\t\t\t14. Cheese Burger\n15. Ala King\t\t\t\t\t16. 2pc Mushroom Pepper Steak\n17. Chicken Spaghetti\t\t\t\t18. 1pc Chicken\n19. 1pc Chicken Spicy\t\t\t\t20. Chessy Egg Desal\n");
+
+        Console.WriteLine("\nPlease Select a Product:");
+        string choice = Console.ReadLine();
+
+        switch (choice)
+        {
+            case "1":
+                order = new SsgEggMfn();
+                break;
+            case "2":
+                order = new Bm();
+                break;
+            case "3":
+                order = new BigMac();
+                break;
+            case "4":
+                order = new McCkn();
+                break;
+            case "5":
+                order = new CknFillet();
+                break;
+            case "6":
+                order = new Mps1();
+                break;
+            case "7":
+                order = new Spag();
+                break;
+            case "8":
+                order = new CSpySpag();
+                break;
+            case "9":
+                order = new C2pc();
+                break;
+            case "10":
+                order = new CSpy2pc();
+                break;
+            case "11":
+                order = new Ccs();
+                break;
+            case "12":
+                order = new Hc();
+                break;
+            case "13":
+                order = new Qpc();
+                break;
+            case "14":
+                order = new Chb();
+                break;
+            case "15":
+                order = new Alaking();
+                break;
+            case "16":
+                order = new Mps2();
+                break;
+            case "17":
+                order = new CknSpag();
+                break;
+            case "18":
+                order = new C1pc();
+                break;
+            case "19":
+                order = new CSpy1pc();
+                break;
+            case "20":
+                order = new CsyEggDsl();
+                break;
+            default:
+                Console.WriteLine("Invalid Selection.");
+                return;
+
+        }
+        Console.WriteLine("Would you like to add fries to your order? (yes/no)");
+        if (Console.ReadLine().ToLower() == "yes")
+        {
+            order.AddOptional("fries", 1.0);
+        }
+        Console.WriteLine("Would you like to add a drink to your order? (yes/no)");
+        if (Console.ReadLine().ToLower() == "yes")
+        {
+            order.AddOptional("drink", 0.5);
+        }
+
+        order.ProcessOrder();
+        Console.WriteLine("Thank you for your order see you again!");
+    }
+}
